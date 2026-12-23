@@ -15,8 +15,9 @@ take-profit. A forced small-clip rotation after bar 54 protects the
 8-trade minimum guardrail in quiet windows.
 
 Dev window (136 hourly bars, buy-and-hold approx -$863 on $10,000):
-this variant -$95, 17 trades, max drawdown -2.8% in local replay with
-10bps fees + 5bps slippage and next-open fills.
+this variant -$95, 17 trades, max drawdown -2.8% in local replay;
+kit grade-local: net PnL -142.38 USDC, 23 trades, max drawdown 3.19%,
+guardrails met.
 
 No lookahead: decisions use closes up to the current bar; the harness
 fills at the next open. Paper money only.
